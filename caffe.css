@@ -1,0 +1,34 @@
+h1 {
+	text-align: center;
+	color:maroon;
+}
+h2 {
+	text-align: center;
+	color:maroon;
+}
+.domanda {
+	font-weight: bold;
+}
+.risposta {
+	font-style:italic;
+}
+table {
+	text-align:center;
+	margin:auto;
+}
+th {
+	background-color:maroon;
+	color:orange;
+	padding: 10px
+}
+td {
+	color:maroon;
+	padding: 10px;
+}
+.corsivo {
+	font-style: italic;
+}
+body {
+	background-color:orange;
+}
+   
